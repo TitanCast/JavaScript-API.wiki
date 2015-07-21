@@ -12,7 +12,7 @@ myDevice.on( "someEvent", function() {
     // someEvent was triggered
 } );
 
-//Detaching a listener
+// Detaching a listener
 myDevice.off( "someEvent" );
 ```
 ---
