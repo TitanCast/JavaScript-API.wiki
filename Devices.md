@@ -15,7 +15,7 @@ myDevice.on( "someEvent", function() {
 //Detaching a listener
 myDevice.off( "someEvent" );
 ```
-
+---
 ###The Events:
 ####*sentRequest*
 
@@ -58,4 +58,33 @@ To find more on understanding the Accelerometer, [look here.](http://developer.a
 
 This event is triggered when the application has loaded the controller sent to it. It's generally safe to start running your initial methods here rather than on the `connectAccept`.
 
-work in progress, check later.
+---
+
+###The Methods:
+
+To call a function/method on a device, just do:
+*`myDevice.method()`*
+
+####*enableAccelerometer()*
+This will enable the accelerometer on the device. After the accelerometer has been enabled, you should start receiving accelerometer data which you can listen for using the `accelerometerData` event listener.
+
+####*disableAccelerometer()*
+This will disable the accelerometer on the device - which is disabled by default to stop battery drain. After it has been disabled, you will stop receiving accelerometer data.
+
+####*setAccelerometerSpeed( speed )*
+This will increase the speed at which the accelerometer updates, thus providing accelerometer data faster. The values for the speed are:
+* *`fastest`* - this will provide accelerometer data the fastest. You can expect around 100 - or even more - updates per second.
+
+* *`game`* - this will provide accelerometer data suitable for games. This can match the speed of `fastest` in most cases.
+
+* *`ui`* - this will provide accelerometer data at the slowest speed. It is used when detecting when to change orientation on an android device.
+
+> Tip - if you wish, you can refer to the `AccelerometerSpeed` global variable instead of passing in a string. For example, `setAccelerometerSpeed( AccelerometerSpeed.FASTEST )` would be synonymous to `setAccelerometerSpeed( "fastest" )`
+
+####*setOrientation( orientation )*
+
+This will set the device's orientation - e.g. *`landscape`* or *`portrait`*. This is *very* useful if you want to make sure that your casted content is displayed properly. Valid orientation values are:
+* `portrait`
+* `landscape`
+* `reverse_portrait`
+* `reverse_landscape`
