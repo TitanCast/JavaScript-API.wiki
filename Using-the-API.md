@@ -36,4 +36,4 @@ var myDevice = CraftminerTC.createDevice(connectionCode);
 
 This is a *good* method of creating a device, as the user can enter an IP address if they wish and it will still function.
 
-**[url=https://github.com/TitanCast/JavaScript-API/wiki/Devices]Find out more about Devices here.[/url]**
+**[Find out more about Devices here](https://github.com/TitanCast/JavaScript-API/wiki/Devices)**
