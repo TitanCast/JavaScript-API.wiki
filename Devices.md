@@ -95,6 +95,6 @@ This will set the device's orientation - e.g. *`landscape`* or *`portrait`*. Thi
 
 The Device class/object also has some properties and values. They can be accessed like this: `myDevice.abc`.
 
-*####*connectionState*
+####*connectionState*
 
 This is a value found in `ConnectionStates`, and represents which state of connection the device is in, such as not connected, which indicates that a request has not been sent, awaiting response, which indicates a request has been sent but has not yet been confirmed and connected, which indicates that the device is connected and in the casting view. These connection states are available through `ConnectionStates.NOT_CONNECTED`, `ConnectionStates.AWAITING_RESPONSE` and `ConnectionStates.CONNECTED`
