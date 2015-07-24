@@ -50,7 +50,7 @@ var MyApp = new TitanCastApplication(
 
 If you want to set an application's icon after the application's creation, you can simply do:
 
-```
+```js
 MyApp.setIcon( your_icon_here );
 ```
 
