@@ -1,6 +1,6 @@
 After getting the API, you can embed it into your HTML documents like so:
 
-```
+```html
 <!doctype html>
 <html>
     <head>
