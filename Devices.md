@@ -6,7 +6,7 @@ If you haven't already, [click here](https://github.com/TitanCast/JavaScript-API
 
 After you have created your `TitanCastDevice`, you need to know how to listen out for certain events. Fortunately, you can attach and detach event listeners easily using the *on* and *off* functions in your Device. For example:
 
-```
+```js
 // Attaching a listener
 myDevice.on( "someEvent", function() {
     // someEvent was triggered
@@ -44,7 +44,7 @@ This event is triggered when custom data from the app is received. The `data` pa
 ####*accelerometerData( data )*
 
 This event is triggered when accelerometer data is received from the app. The attached listener would be passed data in a format such as:
-```
+```js
 {
     x : 1.23,
     y : 1.23,
