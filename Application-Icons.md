@@ -55,3 +55,15 @@ MyApp.setIcon( your_icon_here );
 ```
 
 You **should not** simply do `MyApp.icon = your_icon_here`. Use the set method instead.
+
+##Listening for load events
+
+To figure out when your applicaton icon has finally loaded and been set, just do:
+
+```js
+MyApp.onIconLoad = function(){
+    //the icon has been loaded.
+};
+```
+
+If setting a base64 string (method 3) as an icon, this function will *not* be called.
